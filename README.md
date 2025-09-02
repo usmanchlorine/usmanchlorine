@@ -12,7 +12,7 @@ I am a passionate Software Engineer specializing in Python, Nest Js, Node Js, an
 - 💻 Primary tech stack: Python | Nest Js | Node Js | React Native
 - 🌱 Always learning and exploring new technologies and frameworks
 - 👯 Open to collaborating on exciting projects and open source contributions
-- 📫 Reach out to me at: [your.email@example.com] or connect on LinkedIn
+- 📫 Reach out to me at: [usman.chh2001@gmail.com] or connect on LinkedIn
 
 ---
 
@@ -48,10 +48,8 @@ Here are some repositories you might find interesting:
 
 ## Let's Connect
 
-- LinkedIn: [Your LinkedIn Profile](https://linkedin.com/in/yourprofilename)
-- Twitter: [@yourhandle](https://twitter.com/yourhandle)
-- Portfolio: [yourwebsite.com](https://yourwebsite.com)
-- Email: your.email@example.com
+- LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/usman-ahmed-2001/)
+- Email: usman.chh2001@gmail.com
 
 ---
 
